@@ -1,0 +1,4 @@
+cloud name = dqisctdxz
+api key = 948515789429527
+api secreate = WahG1l6XHFp0nltGekzQJXhqa0I
+api environmental variable = CLOUDINARY_URL=cloudinary://948515789429527:WahG1l6XHFp0nltGekzQJXhqa0I@dqisctdxz

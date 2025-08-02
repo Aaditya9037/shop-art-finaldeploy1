@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Customer",
+    "phone": "7061653197",
+    "email": "adityagr2006@gmail.com",
+    "address": "kharra",
+    "additionalPhone": "9386949914",
+    "cart": [
+      {
+        "id": 7,
+        "name": "Coffin",
+        "price": 200000,
+        "image": "",
+        "description": "for dead peoples",
+        "category": "gadgets",
+        "subcategory": "dead",
+        "seller_id": 6
+      },
+      {
+        "id": 11,
+        "name": "Crown crushers",
+        "price": 20,
+        "image": "https://res.cloudinary.com/dqisctdxz/image/upload/v1753292298/ecommerce_products/wasyvqav7q6vvjy1ce4u.jpg",
+        "description": "no description",
+        "category": "accessories",
+        "subcategory": "logo",
+        "seller_id": 6
+      }
+    ],
+    "totalPrice": 200020,
+    "delivered": true,
+    "rejected": true
+  },
+  {
+    "name": "Customer",
+    "phone": "7061653197",
+    "email": "adityagr2006@gmail.com",
+    "address": "kharra",
+    "additionalPhone": "",
+    "cart": [
+      {
+        "id": 11,
+        "name": "Crown crushers",
+        "price": 20,
+        "image": "https://res.cloudinary.com/dqisctdxz/image/upload/v1753292298/ecommerce_products/wasyvqav7q6vvjy1ce4u.jpg",
+        "description": "no description",
+        "category": "accessories",
+        "subcategory": "logo",
+        "seller_id": 6
+      },
+      {
+        "id": 9,
+        "name": "Laptop",
+        "price": 80000,
+        "image": "",
+        "description": "for students",
+        "category": "electronics",
+        "subcategory": "laptops",
+        "seller_id": 6
+      }
+    ],
+    "totalPrice": 80020
+  },
+  {
+    "name": "Customer",
+    "phone": "7061653197",
+    "email": "adityagr2006@gmail.com",
+    "address": "kharra",
+    "additionalPhone": "",
+    "cart": [
+      {
+        "id": 11,
+        "name": "Crown crushers",
+        "price": 20,
+        "image": "https://res.cloudinary.com/dqisctdxz/image/upload/v1753292298/ecommerce_products/wasyvqav7q6vvjy1ce4u.jpg",
+        "description": "no description",
+        "category": "accessories",
+        "subcategory": "logo",
+        "seller_id": 6
+      }
+    ],
+    "totalPrice": 20,
+    "createdAt": "7/24/2025, 10:02:09 PM",
+    "id": 1753374730251,
+    "delivered": true,
+    "rejected": false
+  },
+  {
+    "name": "Customer",
+    "phone": "7061653197",
+    "email": "adityagr2006@gmail.com",
+    "address": "kharra",
+    "additionalPhone": "",
+    "cart": [
+      {
+        "id": 11,
+        "name": "Crown crushers",
+        "price": 20,
+        "image": "https://res.cloudinary.com/dqisctdxz/image/upload/v1753292298/ecommerce_products/wasyvqav7q6vvjy1ce4u.jpg",
+        "description": "no description",
+        "category": "accessories",
+        "subcategory": "logo",
+        "seller_id": 6
+      }
+    ],
+    "totalPrice": 20,
+    "createdAt": "7/25/2025, 3:19:47 AM",
+    "id": 1753393787106,
+    "delivered": true,
+    "rejected": false
+  }
+]

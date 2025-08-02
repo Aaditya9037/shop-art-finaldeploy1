@@ -1,0 +1,180 @@
+:root {
+  --background-color-light: #ffffff;
+  --text-color-light: #212529;
+  --card-bg-light: #f8f9fa;
+  --card-border-light: #dee2e6;
+  --navbar-bg-light: #007bff;
+  --navbar-text-light: #ffffff;
+  --link-color-light: #007bff;
+  --btn-primary-bg-light: #007bff;
+  --btn-primary-color-light: #ffffff;
+  --input-bg-light: #ffffff;
+  --input-border-light: #ced4da;
+  --dropdown-bg-light: #ffffff;
+  --dropdown-text-light: #212529;
+}
+
+[data-theme="dark"] {
+  --background-color-dark: #212529;
+  --text-color-dark: #f8f9fa;
+  --card-bg-dark: #343a40;
+  --card-border-dark: #495057;
+  --navbar-bg-dark: #343a40;
+  --navbar-text-dark: #f8f9fa;
+  --link-color-dark: #8ab4f8; /* Lighter blue for better contrast */
+  --btn-primary-bg-dark: #0056b3; /* Darker primary button for contrast */
+  --btn-primary-color-dark: #ffffff;
+  --input-bg-dark: #495057;
+  --input-border-dark: #6c757d;
+  --dropdown-bg-dark: #343a40;
+  --dropdown-text-dark: #f8f9fa;
+}
+
+body {
+  padding-top: 56px;
+  background-color: var(--background-color-light);
+  color: var(--text-color-light);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] body {
+  background-color: var(--background-color-dark);
+  color: var(--text-color-dark);
+}
+
+/* Force all text to white in dark mode */
+[data-theme="dark"] * {
+  color: var(--text-color-dark) !important;
+}
+
+.navbar {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: var(--navbar-bg-light) !important;
+  color: var(--navbar-text-light) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] .navbar {
+  background-color: var(--navbar-bg-dark) !important;
+  color: var(--navbar-text-dark) !important;
+}
+
+.navbar-brand, .nav-link {
+  color: var(--navbar-text-light) !important;
+}
+
+[data-theme="dark"] .navbar-brand, [data-theme="dark"] .nav-link {
+  color: var(--navbar-text-dark) !important;
+}
+
+.card {
+  transition: transform 0.2s, background-color 0.3s ease, border-color 0.3s ease;
+  background-color: var(--card-bg-light);
+  border-color: var(--card-border-light);
+}
+
+[data-theme="dark"] .card {
+  background-color: var(--card-bg-dark);
+  border-color: var(--card-border-dark);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Adjust text color for links within dark mode cards if needed */
+.card a {
+  color: var(--link-color-light);
+}
+
+[data-theme="dark"] .card a {
+  color: var(--link-color-dark);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--btn-primary-bg-light);
+  border-color: var(--btn-primary-bg-light);
+  color: var(--btn-primary-color-light);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] .btn-primary {
+  background-color: var(--btn-primary-bg-dark);
+  border-color: var(--btn-primary-bg-dark);
+  color: var(--btn-primary-color-dark);
+}
+
+/* Forms */
+.form-control {
+  background-color: var(--input-bg-light);
+  border-color: var(--input-border-light);
+  color: var(--text-color-light);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] .form-control {
+  background-color: var(--input-bg-dark);
+  border-color: var(--input-border-dark);
+  color: var(--text-color-dark);
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  background-color: var(--dropdown-bg-light);
+  color: var(--dropdown-text-light);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] .dropdown-menu {
+  background-color: var(--dropdown-bg-dark);
+  color: var(--dropdown-text-dark);
+}
+
+.dropdown-item {
+  color: var(--dropdown-text-light);
+}
+
+[data-theme="dark"] .dropdown-item {
+  color: var(--dropdown-text-dark);
+}
+
+.dropdown-item:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.social-icon {
+  font-size: 23px; /* Default size for larger screens */
+}
+
+@media (max-width: 768px) { /* For tablets and smaller */
+  .social-icon {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 576px) { /* For mobile phones */
+  .social-icon {
+    font-size: 18px;
+  }
+}
+
+.social-icon-sm {
+  font-size: 18px; /* Default size for larger screens */
+}
+
+@media (max-width: 768px) { /* For tablets and smaller */
+  .social-icon-sm {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 576px) { /* For mobile phones */
+  .social-icon-sm {
+    font-size: 14px;
+  }
+}

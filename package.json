@@ -1,0 +1,48 @@
+{
+  "name": "ecommerce-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "migrate": "cross-env NODE_EXTRA_CA_CERTS=prod-ca-2021.crt node scripts/migrate.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.2",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.13.1",
+    "chart.js": "^4.4.3",
+    "cloudinary": "^2.7.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^17.2.0",
+    "firebase": "^12.0.0",
+    "firebase-admin": "^13.4.0",
+    "jsonwebtoken": "^9.0.2",
+    "jwt-decode": "^4.0.0",
+    "next": "14.2.5",
+    "nodemailer": "^7.0.5",
+    "pg": "^8.16.3",
+    "react": "^18",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18",
+    "resend": "^4.7.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/chart.js": "^2.9.41",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20",
+    "@types/nodemailer": "^6.4.17",
+    "@types/react": "^18",
+    "@types/react-chartjs-2": "^2.5.7",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  }
+}

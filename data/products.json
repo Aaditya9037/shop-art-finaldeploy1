@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Leather Jacket",
+    "price": 149.99,
+    "image": "/images/jacket.jpg",
+    "description": "A timeless leather jacket made from premium materials.",
+    "category": "clothing",
+    "subcategory": "mens"
+  },
+  {
+    "id": 2,
+    "name": "Slim-Fit Denim Jeans",
+    "price": 89.99,
+    "image": "/images/jeans.jpg",
+    "description": "Comfortable and stylish slim-fit jeans for everyday wear.",
+    "category": "clothing",
+    "subcategory": "womens"
+  },
+  {
+    "id": 3,
+    "name": "Cotton Crew-Neck T-Shirt",
+    "price": 39.99,
+    "image": "/images/tshirt.jpg",
+    "description": "A soft and breathable cotton t-shirt, perfect for layering.",
+    "category": "clothing",
+    "subcategory": "children"
+  },
+  {
+    "id": 4,
+    "name": "Leather Ankle Boots",
+    "price": 129.99,
+    "image": "/images/boots.jpg",
+    "description": "Stylish and durable leather ankle boots for any occasion.",
+    "category": "shoes"
+  },
+  {
+    "id": 5,
+    "name": "Wool Scarf",
+    "price": 49.99,
+    "image": "/images/scarf.jpg",
+    "description": "A warm and cozy wool scarf to complete your winter look.",
+    "category": "accessories"
+  },
+  {
+    "id": 6,
+    "name": "Canvas Backpack",
+    "price": 79.99,
+    "image": "/images/backpack.jpg",
+    "description": "A spacious and durable canvas backpack for all your essentials.",
+    "category": "accessories"
+  }
+]

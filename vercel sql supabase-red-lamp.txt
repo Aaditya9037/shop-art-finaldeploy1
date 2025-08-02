@@ -1,0 +1,8 @@
+POSTGRES_URL="postgres://postgres.hgmtokpvnkvuyusnupmf:iqZx29sLOqVNcv2G@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require&supa=base-pooler.x"
+POSTGRES_USER="postgres"
+POSTGRES_HOST="db.hgmtokpvnkvuyusnupmf.supabase.co"
+SUPABASE_JWT_SECRET="HPXw5yW0pGRgdtF+jmUIPVIx0X3nz32Xe0m45bHerTMZayaiXB19hY6bt7JbAfQZvAwVQOajymoEs4qdj6WZaQ=="
+NEXT_PUBLIC_SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhnbXRva3B2bmt2dXl1c251cG1mIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTMyNzAyMzUsImV4cCI6MjA2ODg0NjIzNX0.3DB0dexa9tsbHOuOp46Fcxt809YoJyofPUKBGtr2msk"
+POSTGRES_PRISMA_URL="postgres://postgres.hgmtokpvnkvuyusnupmf:iqZx29sLOqVNcv2G@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require&pgbouncer=true"
+POSTGRES_PASSWORD="iqZx29sLOqVNcv2G"
+POSTGRES_DATABASE="postgres"

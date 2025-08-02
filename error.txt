@@ -1,0 +1,19 @@
+Failed to compile
+
+Next.js (14.2.5) is outdated (learn more)
+./app/contact/page.tsx
+Error: 
+  × You're importing a component that needs useState. It only works in a Client Component but none of its parents are marked with "use client", so they're Server Components by default.
+  │ Learn more: https://nextjs.org/docs/getting-started/react-essentials
+  │ 
+  │ 
+   ╭─[C:\Users\hp\Desktop\backup\ecommerce-app\app\contact\page.tsx:1:1]
+ 1 │ import React, { useState } from 'react';
+   ·                 ────────
+ 2 │ import Header from '../components/Header';
+ 3 │ 
+ 4 │ export default function ContactPage() {
+   ╰────
+
+Import trace for requested module:
+./app/contact/page.tsx
